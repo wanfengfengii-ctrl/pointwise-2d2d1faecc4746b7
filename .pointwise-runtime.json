@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "kind": "cli",
+  "setup": [],
+  "verify": ["python3.11", "-B", "checkpoint_lab.py", "verify"],
+  "demo": ["python3.11", "-B", "checkpoint_lab.py", "demo"]
+}
